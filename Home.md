@@ -5,3 +5,7 @@
 /Charmonium/Run2018B-17Sep2018-v1/MINIAOD
 /Charmonium/Run2018A-17Sep2018-v1/MINIAOD
 ```
+**MC**
+```
+/BcToJpsiMuNu_JpsiToMuMu_13TeV-TuneCP5-evtgen-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
+```
