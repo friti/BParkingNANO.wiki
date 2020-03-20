@@ -5,7 +5,7 @@
 /Charmonium/Run2018B-17Sep2018-v1/MINIAOD
 /Charmonium/Run2018A-17Sep2018-v1/MINIAOD
 ```
-(lumimask)[https://github.com/vinzenzstampf/HNL/blob/HNL_18/data/golden_but_json.txt]             
+[lumimask](https://github.com/vinzenzstampf/HNL/blob/HNL_18/data/golden_but_json.txt)            
 saved in `/pnfs/psi.ch/cms/trivcat/store/user/friti/crab_job_2020Mar18/Charmonium`.                    
 ***
 **MC**
