@@ -6,12 +6,12 @@
 /Charmonium/Run2018A-17Sep2018-v1/MINIAOD
 ```
 [lumimask](https://github.com/vinzenzstampf/HNL/blob/HNL_18/data/golden_but_json.txt)            
-saved in `/pnfs/psi.ch/cms/trivcat/store/user/friti/crab_job_2020Mar18/Charmonium`.                    
+saved in `/pnfs/psi.ch/cms/trivcat/store/user/friti/crab_job_2020Mar26/Charmonium`.                    
 ***
 **MC**
 ```
 /BcToJpsiMuNu_JpsiToMuMu_13TeV-TuneCP5-evtgen-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 ```
-saved in `/pnfs/psi.ch/cms/trivcat/store/user/friti/crab_job_2020Mar18/BcToJpsiMuNu_JpsiToMuMu_13TeV-TuneCP5-evtgen-pythia8`.
+saved in `/pnfs/psi.ch/cms/trivcat/store/user/friti/crab_job_2020Mar26/BcToJpsiMuNu_JpsiToMuMu_13TeV-TuneCP5-evtgen-pythia8` and '/pnfs/psi.ch/cms/trivcat/store/user/friti/BcToJpsiTauNu'.
 ***
 
